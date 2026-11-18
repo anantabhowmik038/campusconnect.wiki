@@ -17,3 +17,70 @@ UT-10 | F11 | Invalid feedback submission | Validation error returned
 <p><span>These are planned test scenarios, not executed test results.</span></p><h2><span>6. Test Coverage</span></h2><p><span>The team will measure code coverage where supported by the selected testing framework.</span></p><p><span>Coverage evidence should include:</span></p><ul><li><p><span>Executed test counts</span></p></li><li><p><span>Passing and failing test results</span></p></li><li><p><span>Statement coverage</span></p></li><li><p><span>Branch coverage</span></p></li><li><p><span>Function coverage</span></p></li><li><p><span>Line coverage</span></p></li></ul><p><span>Coverage percentages will be reported only after actual test execution.</span></p><h2><span>7. Testing Evidence</span></h2><p><span>Each completed test should include:</span></p><ul><li><p><span>Test ID</span></p></li><li><p><span>Purpose</span></p></li><li><p><span>Input or test data</span></p></li><li><p><span>Expected result</span></p></li><li><p><span>Actual result</span></p></li><li><p><span>Pass/fail status</span></p></li><li><p><span>Relevant screenshot or test output</span></p></li></ul><h2><span>8. Team Contributions</span></h2><p><span>All four members are responsible for testing their assigned features. The documentation owner will consolidate representative evidence from the entire team.</span></p><h2><span>9. Current Status</span></h2><p><span>The testing plan has been prepared. Actual tests, execution results, and coverage statistics will be documented after implementation.</span></p></body></html><!--EndFragment-->
 </body>
 </html>
+
+
+## F04 — Event Proposal & Approval Testing
+
+**Developer:** Ananta Bhowmik  
+**Feature:** F04 — Event Proposal & Approval  
+**Test Framework:** Node.js built-in test runner (`node:test`)  
+**Database:** PostgreSQL 18  
+**Test Status:** 17 Passed, 0 Failed, 0 Skipped
+
+### Test Scope
+
+The F04 automated tests cover:
+
+- Event proposal creation and input validation
+- Club officer authorization and cross-club access restrictions
+- Draft editing and submission
+- Rejected proposal editing and resubmission
+- Admin-only approval and rejection
+- Mandatory rejection feedback
+- Valid state transitions
+- PostgreSQL persistence of review decisions
+- Concurrent administrator review protection
+- Stale submission version detection and HTTP 409 conflict handling
+- Unauthorized API access returning HTTP 401
+
+### Test Files
+
+- `backend/test/eventRoutes.test.js`
+- `backend/test/eventService.test.js`
+- `backend/test/eventPostgres.test.js`
+
+### Verification Commands
+
+```bash
+npm.cmd test
+npm.cmd run build
+git diff --check
+```
+
+### Test Results
+
+| Verification | Result |
+|---|---|
+| Automated Tests | 17 Passed |
+| Failed Tests | 0 |
+| Skipped Tests | 0 |
+| PostgreSQL Integration Tests | Passed |
+| Concurrent Review Regression | Passed |
+| Stale Review Regression | Passed |
+| Production Build | Passed |
+| Git Diff Check | Passed |
+
+### Supporting Evidence
+
+[F04 Test Evidence Document](https://github.com/anantabhowmik038/campusconnect/blob/feat/f04-event-proposal/docs/F04-TEST-EVIDENCE.md)
+
+[F04 Pull Request #7](https://github.com/anantabhowmik038/campusconnect/pull/7)
+
+### Pending Verification
+
+- Authentication integration with F01
+- Eligible-club selection integration with F02
+- Signed-in officer and administrator browser testing
+- UI screenshots and complete end-to-end workflow verification
+
+**Note:** Automated test success does not mean signed-in browser testing is complete. The latter remains pending until authentication integration.
