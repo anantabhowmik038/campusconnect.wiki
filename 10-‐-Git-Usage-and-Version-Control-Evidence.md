@@ -94,3 +94,43 @@ Screenshots should demonstrate:
 ## 8. Current Status
 
 The initial repository and Wiki setup have been completed. Actual feature branches, Pull Requests, review history, and merge evidence are pending implementation.
+
+## F04 — Event Proposal & Approval: Git Evidence
+
+**Developer:** Ananta Bhowmik  
+**Feature Branch:** `feat/f04-event-proposal`  
+**Commit:** `bdbaa25a`  
+**Commit Message:** `feat: add event proposal workflow`  
+**Pull Request:** [PR #7 — F04 Event Proposal and Approval](https://github.com/anantabhowmik038/campusconnect/pull/7)  
+**Reviewer:** Tasnim Binte Rabbani  
+**Review Status:** Requested; feedback pending
+
+### Development Workflow
+
+F04 was developed on a separate feature branch to keep its implementation isolated from the main branch.
+
+The commit includes 22 files covering the Express backend, React frontend, PostgreSQL migration, automated tests, and test documentation.
+
+The branch was pushed to GitHub, and PR #7 was opened against `main` for peer review.
+
+### Verification Before Pull Request
+
+- 17 automated tests passed.
+- PostgreSQL persistence and concurrency tests passed.
+- Frontend production build passed.
+- Local database migrations 001 and 002 were applied and verified.
+- The working tree was clean after committing and pushing.
+
+### Supporting Links
+
+- [F04 Commit](https://github.com/anantabhowmik038/campusconnect/commit/bdbaa25a149931326b04095a2f28fb2a8727d63b)
+- [F04 Pull Request #7](https://github.com/anantabhowmik038/campusconnect/pull/7)
+- [F04 Test Evidence](https://github.com/anantabhowmik038/campusconnect/blob/feat/f04-event-proposal/docs/F04-TEST-EVIDENCE.md)
+
+### Pending Work
+
+- Peer review and any required corrections
+- F01 authentication integration
+- F02 eligible-club selection integration
+- Signed-in browser testing and screenshots
+- Final merge after approval and verification
