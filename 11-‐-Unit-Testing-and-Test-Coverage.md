@@ -84,3 +84,35 @@ git diff --check
 - UI screenshots and complete end-to-end workflow verification
 
 **Note:** Automated test success does not mean signed-in browser testing is complete. The latter remains pending until authentication integration.
+### F05 — Event Discovery & Filtering: Test Evidence
+
+**Feature Owner:** Ananta Bhowmik  
+**Pull Request:** [[PR #8](https://github.com/anantabhowmik038/campusconnect/pull/8)](https://github.com/anantabhowmik038/campusconnect/pull/8)
+
+#### Automated Testing
+- Test Command: `npm.cmd test`
+- Result: **12 Passed, 0 Failed, 0 Skipped**
+- Includes PostgreSQL integration tests using a disposable PostgreSQL 18.7 database.
+- Frontend Production Build: Passed (`npm.cmd run build`).
+- Git Whitespace Validation: Passed (`git diff --check`).
+
+#### Manual Browser Testing
+The following 11 checks were reported as completed:
+
+1. Published event listing.
+2. Keyword search.
+3. Category filtering.
+4. Date range filtering.
+5. Combined filtering and pagination.
+6. Public event details.
+7. Back navigation with filter restoration.
+8. Unpublished event protection.
+9. Responsive mobile layout at 440px and 360px.
+10. Keyboard navigation using Tab and Enter.
+11. Offline error handling and successful retry.
+
+**Test Documentation:** `docs/F05-TEST-EVIDENCE.md`
+
+**Evidence Note:** Browser checks are user-reported. Screenshot attachments are pending.
+
+**Current Status:** F05 testing completed independently; integrated regression testing with F01/F04 remains pending.
