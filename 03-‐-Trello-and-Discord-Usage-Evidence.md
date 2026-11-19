@@ -87,3 +87,37 @@ The use of Trello, Discord, and GitHub provided a traceable workflow for:
 <img width="1811" height="894" alt="Screenshot 2026-11-19 024025" src="https://github.com/user-attachments/assets/c7336251-f2fb-47b8-a5b9-b7ea285ca620" />
 <img width="1753" height="718" alt="Screenshot 2026-11-19 024102" src="https://github.com/user-attachments/assets/16d30750-4ce4-4a7d-a73f-c5a0611b50e8" />
 <img width="1331" height="690" alt="Screenshot 2026-11-19 024126" src="https://github.com/user-attachments/assets/d0a7967a-84f6-4ea6-bc76-bf331e199cfb" />
+### F05 — Event Discovery & Filtering: Collaboration Evidence
+
+**Feature Owner:** Ananta Bhowmik  
+**Reviewer:** Tasnim Binte Rabbani  
+**Trello Status:** DOING  
+**Pull Request:** [[PR #8 — Event Discovery & Filtering](https://github.com/anantabhowmik038/campusconnect/pull/8)](https://github.com/anantabhowmik038/campusconnect/pull/8)
+
+#### Trello Task Tracking
+- Updated the F05 card with implementation progress and testing results.
+- Recorded the commit reference `e3ff4f26`.
+- Attached GitHub Pull Request #8 to the Trello card.
+- Kept the task in DOING because peer review and integration are pending.
+
+#### Team Communication
+- Requested peer code review from Tasnim through GitHub.
+- Coordinated F05 progress and review requirements through the team's Discord workflow.
+
+#### Development Progress
+- Implemented event listing, search, filtering, sorting, pagination, and event details.
+- Completed 12 automated tests successfully.
+- Reported 11 completed manual browser checks.
+- Submitted PR #8 for review.
+
+**Pending Activities:**
+- Complete peer code review.
+- Integrate F05 with F01 authentication and F04 event proposals.
+- Perform final integration and regression testing.
+
+**Evidence References:**
+- GitHub PR #8
+- F05 Trello task card
+- `docs/F05-TEST-EVIDENCE.md`
+
+**Note:** Screenshots will be attached separately where required.
