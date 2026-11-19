@@ -134,3 +134,29 @@ The branch was pushed to GitHub, and PR #7 was opened against `main` for peer re
 - F02 eligible-club selection integration
 - Signed-in browser testing and screenshots
 - Final merge after approval and verification
+
+### F05 — Event Discovery & Filtering
+
+**Developer:** Ananta Bhowmik  
+**Feature Branch:** `feat/f05-event-discovery`  
+**Commit:** `e3ff4f26`  
+**Commit Message:** `feat: add event discovery`  
+**Pull Request:** [[PR #8 — F05: Event Discovery and Filtering](https://github.com/anantabhowmik038/campusconnect/pull/8)](https://github.com/anantabhowmik038/campusconnect/pull/8)  
+**Reviewer:** Tasnim Binte Rabbani
+
+**Implementation Summary:**
+- Implemented public event listing and event details.
+- Added keyword search, category filtering, date range filtering, sorting, and pagination.
+- Implemented filter restoration after returning from event details.
+- Restricted public event discovery to published events.
+- Added responsive React components, API routes, validation, tests, and demo seed data.
+
+**Verification:**
+- Automated Tests: 12 passed.
+- Manual Browser Checks: 11 completed.
+- Frontend Build: Passed.
+- Git Whitespace Check: Passed.
+
+**Current Status:** Pull request submitted; peer review and integration pending.
+
+**Note:** The feature has not yet been merged into `main`.
