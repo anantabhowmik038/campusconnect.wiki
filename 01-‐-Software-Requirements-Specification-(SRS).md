@@ -114,10 +114,10 @@ The system supports three primary roles:
   * **Post-condition:** Membership state and status tracker are updated.
 
 ### 6.2 Visual Diagrams (Manual Image Upload)
-* **UML Use Case Diagram (F01–F03):**  
-  `![UML Use Case Diagram - F01, F02, F03](https://raw.githubusercontent.com/anantabhowmik038/campusconnect/refs/heads/feat/f02-club-management/docs/images/use-case-diagram.jpeg)`  
+* **UML Use Case Diagram (F01–F03):** 
+   ![UML Use Case Diagram - F01, F02, F03](https://raw.githubusercontent.com/anantabhowmik038/campusconnect/refs/heads/feat/f02-club-management/docs/images/use-case-diagram.jpeg)  
 * **DFD Level 0 (Context Diagram):**  
-  `![DFD Level 0 - Context Diagram](https://raw.githubusercontent.com/anantabhowmik038/campusconnect/refs/heads/feat/f02-club-management/docs/images/dfd-level-zero.jpeg)`  
+   ![DFD Level 0 - Context Diagram](https://raw.githubusercontent.com/anantabhowmik038/campusconnect/refs/heads/feat/f02-club-management/docs/images/dfd-level-zero.jpeg)
 
 ---
 
