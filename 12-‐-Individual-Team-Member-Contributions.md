@@ -18,21 +18,18 @@ Individual contributions are documented using GitHub commits, pull requests, cod
 
 ## 2. Team Member Responsibilities
 
-### Member 1 — Tasnim Binte Rabbani
+### Member 1 — Tasnim Binte Rabbani — Full-Stack Club Management (F02), API & Test Integration
 
-**Assigned Features:**
-- F01 — Authentication & Role-Based Access Control
-- F02 — Club Directory & Administration
-- F03 — Club Membership Management
-
-**Documentation Responsibilities:**
-- Software Requirements Specification (SRS)
-- Coding Standards and Guidelines
-- Source Code Documentation Tool
-
-**Peer Review Responsibilities:**
-- Review Omar's feature code as assigned.
-- Review Ananta's F04 Pull Request #7.
+* **Frontend Club Management & API Standardization (`ClubsPage.jsx`, `App.jsx`):**
+  * Standardized API base URL routing through the Vite proxy (`/api/health` and `/api/clubs`) to eliminate `/api/api/clubs` duplication and `404` health-check/API errors.
+  * Built and refined role-aware UI workflows for guests, students, club officers, and campus administrators, including search/category filtering, inactive club visibility toggles for admins, club creation, club editing, and member roster display.
+* **Backend Club Controller & Model Implementation (`clubController.js`, `clubModel.js`):**
+  * Implemented club listing, filtering, creation, and partial updates with proper validation, duplicate-name conflict handling (`409`), and role/ownership authorization checks (`401`/`403`).
+  * Added support for both integer and UUID club identifiers as well as flexible authenticated user ID resolution (`req.user.id`, `userId`, `user_id`, `sub`) to prevent `400` bad-request errors.
+  * Replaced hardcoded member counts with dynamic approved membership counts from `club_memberships` (with safe schema fallback) and added authorized `findMembersByClubId` roster retrieval for authenticated users while keeping guest responses restricted.
+* **Branch Hygiene & Automated Route Testing (`clubs.routes.test.js`, `.env.example`):**
+  * Audited F02 branch changes against F01 authentication work and restored clean `.env.example` templates without exposing sensitive credentials.
+  * Added automated route tests (`node --test`) covering public listing/search/filtering, guest vs. authenticated payloads, authorized club creation, student and unauthorized officer restrictions, club editing by assigned officers and admins, invalid/missing club IDs (`400`/`404`), and duplicate club names (`409`).
 
 ### Member 2 — Ananta Bhowmik
 
@@ -196,6 +193,8 @@ The review requested corrections and relevant automated tests before integration
 - [F04 Pull Request #7](https://github.com/anantabhowmik038/campusconnect/pull/7)
 - [F04 Test Evidence Document](https://github.com/anantabhowmik038/campusconnect/blob/feat/f04-event-proposal/docs/F04-TEST-EVIDENCE.md)
 - [F01 Code Review — Pull Request #6](https://github.com/anantabhowmik038/campusconnect/pull/6)
+- [F01 Pull Request #6](https://github.com/anantabhowmik038/campusconnect/pull/6)
+- [F02 Pull Request #12](https://github.com/anantabhowmik038/campusconnect/pull/12)
 
 #### Remaining F04 Work
 
