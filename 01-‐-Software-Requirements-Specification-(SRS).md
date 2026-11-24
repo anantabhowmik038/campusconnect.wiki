@@ -113,7 +113,7 @@ The system supports three primary roles:
   * **Alternative / Exception Flow:** Duplicate requests or actions on non-existent/unauthorized records are rejected.
   * **Post-condition:** Membership state and status tracker are updated.
 
-### 6.2 Visual Diagrams (Manual Image Upload)
+### 6.2 Visual Diagrams 
 * **UML Use Case Diagram (F01–F03):** 
    ![UML Use Case Diagram - F01, F02, F03](https://raw.githubusercontent.com/anantabhowmik038/campusconnect/refs/heads/feat/f02-club-management/docs/images/use-case-diagram.jpeg)  
 * **DFD Level 0 (Context Diagram):**  
