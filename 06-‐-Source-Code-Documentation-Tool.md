@@ -1,94 +1,108 @@
-# Source Code Documentation Tool
+# 06 — Source Code Documentation Tool
 
 **Project:** CampusConnect — Campus Event & Club Management System  
+**Course:** CSE451 — Software Engineering  
 **Responsible Member:** Tasnim Binte Rabbani  
-**Proposed Tool:** JSDoc  
-**Status:** Proposed — Installation and Output Verification Pending
+**Documentation Tool:** JSDoc  
+**Status:** Active & In Progress
+
+---
 
 ## 1. Introduction
 
-Source code documentation helps developers understand functions, modules, parameters, return values, and implementation responsibilities.
-
-CampusConnect proposes using JSDoc, a documentation generation tool for JavaScript.
+Source code documentation helps team members understand functions, modules, parameters, return values, and implementation responsibilities without having to read every line of code from scratch. Because CampusConnect is developed by four team members using React + Vite, Node.js + Express, and PostgreSQL, **JSDoc** is used to document backend services, controllers, middleware, and key helper functions consistently.
 
 ## 2. Why JSDoc?
 
-JSDoc is suitable for the proposed JavaScript technology stack because it:
+- Supports structured documentation comments directly inside JavaScript files.
+- Clearly documents function parameters, expected types, edge cases, and return values.
+- Generates browsable static HTML documentation for quick reference across modules.
+- Helps teammates understand shared modules, including authentication, role-based access control (RBAC), club administration, and membership logic.
+- Keeps code explanations close to the implementation, making documentation easier to maintain as the code changes.
 
-- Supports structured documentation comments.
-- Describes function parameters and return values.
-- Can generate browsable HTML documentation.
-- Helps team members understand shared source code.
-- Supports ongoing maintenance.
+## 3. Installation and Setup
 
-## 3. Installation
-
-After the JavaScript stack is approved, install JSDoc in the relevant Node.js project:
+Install **JSDoc** as a development dependency from the Node.js project directory:
 
 ```bash
 npm install --save-dev jsdoc
 ```
 
-Verify installation:
+Verify that JSDoc is installed and accessible:
 
 ```bash
 npx jsdoc --version
 ```
 
-## 4. Documentation Convention
+## 4. Documentation Format and Conventions
 
-Use JSDoc comments for important functions and modules.
+Key service functions, middleware guards, validation helpers, and business-logic handlers should use JSDoc comment blocks placed directly above their function definitions.
 
-Common tags include:
+Common JSDoc tags include:
 
-- `@param` — Describes input parameters.
-- `@returns` — Describes the returned value.
-- `@throws` — Describes possible exceptions.
-- `@typedef` — Defines a custom type.
+- **`@param`** — Specifies a parameter's name, expected type, and description.
+- **`@returns`** — Describes the returned value or resolved promise.
+- **`@throws`** — Documents errors that may be thrown when validation, authorization, or conflict rules fail.
+- **`@typedef`** — Defines reusable object shapes, such as request or response structures.
 
-## 5. Sample Documented Function
+## 5. Sample Documented Functions (F01–F03)
 
-The following is an illustrative example, not yet verified as part of the actual implementation.
+The following examples align with **F01** (User Authentication & RBAC) and **F03** (Club Membership Management).
+
+### 5.1 Student Account Registration (F01)
 
 ```javascript
 /**
- * Checks whether an event has available seats.
+ * Registers a new student account with a default non-privileged role.
  *
- * @param {number} capacity - Maximum event capacity.
- * @param {number} registered - Confirmed registrations.
- * @returns {boolean} True if seats are available.
+ * @param {Object} input - Registration payload containing name, email, and password.
+ * @param {string} input.fullName - User's full name.
+ * @param {string} input.email - Unique user email address.
+ * @param {string} input.password - Plaintext password before hashing.
+ * @returns {Promise<Object>} Created user record with the safe default role.
  */
-function hasAvailableSeats(capacity, registered) {
-  return registered < capacity;
+async function registerStudentAccount(input) {
+  // Hash password, enforce the default non-privileged role, and save the active user.
 }
 ```
 
-## 6. Documentation Generation
+### 5.2 Club Membership Request (F03)
 
-For a JavaScript source directory, a possible generation command is:
-
-```bash
-npx jsdoc -r server/src -d docs/generated/jsdoc
+```javascript
+/**
+ * Submits a club membership request after checking for duplicate active or pending requests.
+ *
+ * @param {number|string} userId - Authenticated student ID.
+ * @param {number|string} clubId - Target approved club ID.
+ * @returns {Promise<Object>} Newly created pending membership record.
+ */
+async function submitClubMembershipRequest(userId, clubId) {
+  // Verify that the club is approved and prevent duplicate pending or approved memberships.
+}
 ```
 
-The source path must be updated to match the actual CampusConnect project structure.
+## 6. Generating HTML Documentation
 
-The generated HTML pages can be opened in a browser to inspect the documented functions.
+Generate browsable HTML documentation from the backend source directory with:
 
-## 7. Required Screenshots
+```bash
+npx jsdoc -r backend/src -d docs/generated/jsdoc
+```
 
-Include real screenshots of:
+After generation, the output directory should contain an **`index.html`** file and any module-level HTML pages produced from the JSDoc comments. Open `docs/generated/jsdoc/index.html` in a web browser to inspect the generated documentation, including documented functions, parameters, and return types.
 
-1. JSDoc installation or version verification.
-2. A documented CampusConnect source file.
-3. The documentation generation command.
-4. Generated HTML documentation.
-5. At least one actual documented project function.
+> **Note:** The generated output will only include source files and documentation comments that JSDoc can parse. Make sure the relevant backend files contain JSDoc comments before generating the documentation.
 
-## 8. Maintenance Procedure
+## 7. Maintenance Procedure
 
-Documentation should be updated when documented function behavior, parameters, or return values change.
+Whenever a function's parameters, behavior, role restrictions, or error conditions change during feature development or peer review, update its JSDoc comment in the same commit or pull request. Regenerate the HTML documentation to verify that the changes appear correctly before final submission.
 
-## 9. Current Status
+### JSDoc Installation and Generation in the Terminal
+![JSDoc Installation](https://raw.githubusercontent.com/anantabhowmik038/campusconnect/refs/heads/feat/f02-club-management/docs/images/jsdoc-instalation.jpeg)
 
-JSDoc is proposed. Tool installation, project integration, and generated output evidence will be added after implementation.
+### Generated JSDoc HTML Documentation in the Browser
+![Generated JSDoc HTML Documentation](https://raw.githubusercontent.com/anantabhowmik038/campusconnect/refs/heads/feat/f02-club-management/docs/images/jsdoc-output.jpeg)
+
+## 8. Current Status
+
+JSDoc conventions and sample documentation for F01–F03 have been established. The conventions are being applied to documented backend modules, and the generated HTML documentation will be updated as implementation progresses.
