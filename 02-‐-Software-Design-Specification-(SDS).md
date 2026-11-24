@@ -104,7 +104,7 @@ Following our course DFD Level 0 format, **CampusConnect System** is shown as th
 *(Database reads/writes happen behind the scenes in PostgreSQL for users, clubs, memberships, events, etc.)*
 
 **DFD Level 0 Image:**  
-`![DFD Level 0](PASTE_DFD_LEVEL_0_URL_HERE)`
+![DFD Level 0](https://raw.githubusercontent.com/anantabhowmik038/campusconnect/refs/heads/feat/f02-club-management/docs/images/dfd-level-zero.jpeg)
 
 ---
 
