@@ -106,7 +106,33 @@ const publishedEvents =
 | TC-04 | Filter 23 Nov 2026 | 1 matching event displayed — PASS |
 | TC-05 | Open Event Details | Event information displayed — PASS |
 
-The development record also reports 12 passing automated tests, including PostgreSQL integration tests.
+
+### Manual Testing Evidence
+
+
+**Figure 3: Category Filtering Test**
+
+<img src="https://github.com/user-attachments/assets/93de77ae-e79c-4df4-b517-49cd756b567f" alt="F05 Category Filtering Test" width="850" />
+
+**Test Result: PASS**
+
+The category filter was tested using "Cultural". The system displayed one matching event, "Cultural Showcase", confirming that category filtering works correctly.
+
+
+**Figure 4: Date Filtering Test**
+
+<img src="https://github.com/user-attachments/assets/3d2c4a11-7a44-407e-bf9f-82f360418a98" alt="F05 Date Filtering Test" width="850" />
+
+**Test Result: PASS**
+
+The date filter was tested using November 23, 2026, as both the start and end dates. The system displayed one matching event, "Cultural Showcase", confirming that date-based filtering works correctly.
+
+
+
+### Automated Testing
+
+The development record reports 12 passing automated tests, including PostgreSQL integration tests.
+
 
 ## 6. GitHub Evidence
 
