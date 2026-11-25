@@ -158,8 +158,17 @@ The F05 implementation was reviewed and approved by a team member through GitHub
 <img src="https://github.com/user-attachments/assets/c0809f83-5905-4249-8c47-0d553d5986f1" alt="F05 Pull Request Review Approval" width="850" />
 
 
+
 ## 7. Individual Contribution
 
-I developed F05, including the event listing interface, keyword search, category and date filtering, event details, backend APIs, PostgreSQL queries, and testing.
+**Developer:** Ananta Bhowmik
 
-**Current Status:** F05 has been demonstrated locally using database-backed demo events. Final integration into the shared application is pending.
+I implemented the F05 Event Discovery & Filtering feature, including:
+
+- Public event listing and event details UI.
+- Keyword search, category and date filtering, and sorting.
+- Express REST APIs and PostgreSQL integration.
+- Automated tests and manual functional testing.
+- GitHub pull request submission and team code review.
+
+**Status:** Feature implemented and locally tested. Final integration is pending.
