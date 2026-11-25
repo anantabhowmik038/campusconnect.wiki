@@ -134,13 +134,29 @@ The date filter was tested using November 23, 2026, as both the start and end da
 The development record reports 12 passing automated tests, including PostgreSQL integration tests.
 
 
+
 ## 6. GitHub Evidence
 
-- [[F05 Feature Pull Request #8](https://github.com/anantabhowmik038/campusconnect/pull/8)](https://github.com/anantabhowmik038/campusconnect/pull/8)
-- [[F04/F05 Integration Pull Request #11](https://github.com/anantabhowmik038/campusconnect/pull/11)](https://github.com/anantabhowmik038/campusconnect/pull/11)
-- [[F05 Testing Evidence](https://github.com/anantabhowmik038/campusconnect/blob/feat/f05-event-discovery/docs/F05-TEST-EVIDENCE.md)](https://github.com/anantabhowmik038/campusconnect/blob/feat/f05-event-discovery/docs/F05-TEST-EVIDENCE.md)
+- [F05 Feature Pull Request #8](https://github.com/anantabhowmik038/campusconnect/pull/8)
+- [F04/F05 Integration Pull Request #11](https://github.com/anantabhowmik038/campusconnect/pull/11)
+- [F05 Testing Evidence](https://github.com/anantabhowmik038/campusconnect/blob/feat/f05-event-discovery/docs/F05-TEST-EVIDENCE.md)
 
-**Code Review:** The PRs provide the development and integration history. Review comments and corrective actions should be documented using their actual GitHub evidence.
+### Code Review Evidence
+
+**Feature:** F05 — Event Discovery & Filtering
+
+**Pull Request:** PR #8
+
+**Reviewer:** Tasnim494
+
+**Review Status:** Approved
+
+The F05 implementation was reviewed and approved by a team member through GitHub Pull Request #8. The pull request has no merge conflicts and is awaiting final integration.
+
+**Figure 5: GitHub Pull Request Review Approval**
+
+<img src="https://github.com/user-attachments/assets/c0809f83-5905-4249-8c47-0d553d5986f1" alt="F05 Pull Request Review Approval" width="850" />
+
 
 ## 7. Individual Contribution
 
