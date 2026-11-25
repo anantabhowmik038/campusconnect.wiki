@@ -30,8 +30,19 @@ The Event Discovery feature allows students and visitors to browse published cam
 ## 3. UI Design
 
 **Event Discovery Page:** Displays published events with keyword search, category filtering, date filtering, and sorting.
+<img src="https://github.com/user-attachments/assets/e12f26ae-294f-4c6d-9518-c615f7b774f8" alt="F05 Event Discovery Interface" width="850" />
+
+**Figure 1: F05 Event Discovery Interface**
+
+The interface displays published campus events with keyword search, category and date filters, and sorting options. Four demo events were successfully loaded from PostgreSQL.
 
 **Event Details Page:** Displays the event title, category, organizing club, schedule, capacity, and description.
+
+<img src="https://github.com/user-attachments/assets/e72f287b-0dbd-4e48-8801-13e0a38a6a51" alt="F05 Event Details Page" width="850" />
+
+**Figure 2: F05 Event Details Page**
+
+The page displays detailed information about the selected Robotics Workshop event, including its schedule, organizing club, capacity, and description.
 
 ## 4. Implementation
 
