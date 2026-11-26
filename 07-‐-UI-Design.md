@@ -11,9 +11,9 @@
 
 ## 1. Introduction
 
-The CampusConnect user interface is designed to provide students, club officers, and campus administrators with a consistent platform for campus event and club management.
+The CampusConnect user interface provides students, club officers, and campus administrators with a shared platform for campus event and club management.
 
-The application uses React components, shared navigation, reusable interface elements, forms, status indicators, and validation messages.
+The application uses React components, reusable interface elements, shared navigation, forms, status indicators, and validation messages.
 
 Eight of the twelve originally planned features have been implemented and integrated into the current application.
 
@@ -25,12 +25,12 @@ Eight of the twelve originally planned features have been implemented and integr
 - Use familiar campus-related terminology.
 - Support desktop and mobile layouts.
 - Support role-specific user workflows.
-- Provide understandable form labels and validation messages.
+- Provide understandable labels and validation messages.
 - Display meaningful status and feedback messages.
 - Reduce unnecessary steps in common tasks.
 - Maintain consistent typography, colors, spacing, and components.
 
-These objectives guided the implementation. Remaining usability limitations are documented in Section 08.
+Remaining usability limitations are documented in Section 08.
 
 ---
 
@@ -65,14 +65,16 @@ These objectives guided the implementation. Remaining usability limitations are 
 
 ### 4.1 Color Scheme
 
-The interface uses a consistent visual design consisting of:
+The application follows a shared visual design.
 
-- Dark navy sidebar for navigation.
-- Green primary buttons and action indicators.
-- Light backgrounds for content areas.
-- White cards for grouped information.
-- Green badges for implemented features.
-- Neutral badges for future-scope features.
+| Design Element | Visual Convention |
+|---|---|
+| Sidebar | Dark navy |
+| Primary buttons | Green |
+| Content background | Light neutral colors |
+| Information cards | White |
+| Implemented status | Green badges |
+| Future Scope status | Neutral badges |
 
 Some text contrast limitations were identified through Lighthouse and are documented in Section 08.
 
@@ -80,8 +82,7 @@ Some text contrast limitations were identified through Lighthouse and are docume
 
 The application uses:
 
-- Clear page headings.
-- Readable form labels.
+- Clear page headings and form labels.
 - Consistent content spacing.
 - Card-based information grouping.
 - Shared navigation components.
@@ -89,28 +90,21 @@ The application uses:
 
 ### 4.3 Forms and Interactive Controls
 
-Forms use text inputs, dropdown selectors, date controls, action buttons, and validation messages according to the requirements of each feature.
+Forms use text inputs, dropdown selectors, date controls, action buttons, and validation messages according to feature requirements.
 
-Examples include:
-
-- Authentication forms.
-- Event proposal forms.
-- Event search and filtering controls.
-- QR attendance controls.
-- Venue booking requests.
-- Feedback and rating forms.
+These controls support authentication, event proposals, event filtering, QR attendance, venue booking, and feedback submission.
 
 ### 4.4 Responsive Design
 
 Responsive CSS and flexible layouts support different viewport sizes.
 
-However, complete interactive mobile verification remains pending. The mobile navigation limitation identified during usability evaluation is documented in Section 08.
+Comprehensive interactive mobile verification remains pending. The mobile navigation limitation identified during usability evaluation is documented in Section 08.
 
 ---
 
 ## 5. Representative UI Screenshots
 
-The following subsections document representative interfaces from the implemented CampusConnect application.
+The following subsections present representative interfaces from the implemented CampusConnect application.
 
 ### 5.1 Shared Home Dashboard
 
@@ -129,7 +123,11 @@ The dashboard provides a common entry point to the application.
 
 The updated dashboard displays eight implemented features out of twelve planned features.
 
-**Figure 1:** CampusConnect home dashboard.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/bd7a80bc-0f6d-48c7-b081-aa0a0c169120" width="800" alt="CampusConnect Home Dashboard">
+</p>
+
+**Figure 1:** CampusConnect home dashboard showing the application overview and implementation progress.
 
 ---
 
@@ -138,9 +136,13 @@ The updated dashboard displays eight implemented features out of twelve planned 
 **Feature:** Shared Application Interface  
 **User Role:** All Users  
 
-The feature overview organizes functionality according to the four development teams' responsibility groups.
+The feature overview organizes functionality according to the four team members' assigned responsibility groups.
 
 Implemented features display green status badges, while features outside the current release display neutral Future Scope badges.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8c65ddf0-271e-49e0-a1a9-c359b9350d97" width="800" alt="Feature Implementation Overview">
+</p>
 
 **Figure 2:** Feature cards showing implemented and future-scope modules.
 
@@ -149,6 +151,7 @@ Implemented features display green status badges, while features outside the cur
 ### 5.3 F01 — Login and Authentication
 
 **Feature ID:** F01  
+**Feature Owner:** Tasnim Binte Rabbani  
 **User Role:** Student, Club Officer and Campus Administrator  
 
 The login interface allows registered users to authenticate using their credentials.
@@ -162,13 +165,20 @@ The login interface allows registered users to authenticate using their credenti
 
 The backend verifies authentication tokens and user roles before allowing protected operations.
 
-**Figure 3:** CampusConnect login interface.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4a805633-548f-4c77-aa04-ea63e22de6fc" width="800" alt="CampusConnect Login Interface">
+</p>
+
+**Figure 3:** CampusConnect login and authentication interface.
+
+**Evidence:** [Shared Authentication Integration PR #18](https://github.com/anantabhowmik038/campusconnect/pull/18)
 
 ---
 
 ### 5.4 F02 — Club Directory and Administration
 
 **Feature ID:** F02  
+**Feature Owner:** Tasnim Binte Rabbani  
 **User Role:** Student, Club Officer and Campus Administrator  
 
 The club directory provides access to available campus clubs.
@@ -183,7 +193,13 @@ The club directory provides access to available campus clubs.
 
 Club management permissions are enforced through backend authorization.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d2af6d6e-e70b-4deb-aa36-22f233702800" width="800" alt="Club Directory and Administration">
+</p>
+
 **Figure 4:** Club directory and filtering interface.
+
+**Evidence:** [F02 Pull Request #12](https://github.com/anantabhowmik038/campusconnect/pull/12)
 
 ---
 
@@ -206,7 +222,17 @@ Club officers use the proposal interface to prepare and submit event proposals.
 - Review rejection feedback.
 - Revise and resubmit rejected proposals.
 
-**Figure 5:** Event proposal management interface.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/66e1223a-0cc2-4d24-a03d-37f58d754b51" width="800" alt="F04 Event Proposal Interface">
+</p>
+
+**Figure 5(a):** F04 event proposal management interface.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c5144e50-7d3a-401b-b3d1-570519f6e273" width="800" alt="F04 Additional Interface Evidence">
+</p>
+
+**Figure 5(b):** Additional interface evidence for the F04 event proposal and approval module.
 
 #### Administrator Approval Queue
 
@@ -220,15 +246,15 @@ Campus administrators use the approval queue to review submitted proposals.
 - Reject proposals with feedback.
 - Prevent invalid or outdated review decisions.
 
-**Figure 6:** Administrator event approval and review interface.
+Additional approval, rejection, revision, and resubmission screenshots are documented in the individual F04 Wiki page.
 
 **Supporting Documentation:**
 
-- [F04 Pull Request](https://github.com/anantabhowmik038/campusconnect/pull/7)
-- [F04 Integration Pull Request](https://github.com/anantabhowmik038/campusconnect/pull/18)
+- [F04 Individual Wiki](https://github.com/anantabhowmik038/campusconnect/wiki/F04-%E2%80%94-Event-Proposal-and-Approval-%E2%80%94-Ananta-Bhowmik)
+- [F04 Pull Request #7](https://github.com/anantabhowmik038/campusconnect/pull/7)
+- [F04 Integration PR #18](https://github.com/anantabhowmik038/campusconnect/pull/18)
 
 ---
-
 ### 5.6 F05 — Event Discovery and Filtering
 
 **Feature ID:** F05  
@@ -248,8 +274,6 @@ The event discovery interface allows users to browse published campus events.
 - Published event listing.
 - Filter reset.
 
-**Figure 7:** Event discovery interface with search and filtering controls.
-
 #### Event Details Interface
 
 The event details interface presents information about a selected published event.
@@ -261,21 +285,32 @@ The event details interface presents information about a selected published even
 - Review event schedule and location.
 - Return to the event listing with filter restoration.
 
-**Figure 8:** Published event details interface.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ce0e9dfc-409a-4963-856b-3ab4bbf73d1c" width="800" alt="F05 Event Discovery Interface Evidence">
+</p>
+
+**Figure 6(a):** Representative interface evidence for F05 Event Discovery and Filtering.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ee02b2d3-5584-4ef2-ac56-5ec17f02c15f" width="800" alt="F05 Additional Interface Evidence">
+</p>
+
+**Figure 6(b):** Additional interface evidence for the F05 module.
 
 **Supporting Documentation:**
 
-- [F05 Pull Request](https://github.com/anantabhowmik038/campusconnect/pull/8)
-- [F05 Integration Pull Request](https://github.com/anantabhowmik038/campusconnect/pull/18)
+- [F05 Pull Request #8](https://github.com/anantabhowmik038/campusconnect/pull/8)
+- [F05 Integration PR #18](https://github.com/anantabhowmik038/campusconnect/pull/18)
 
 ---
 
 ### 5.7 F07 — QR Attendance and Check-in
 
 **Feature ID:** F07  
+**Feature Owner:** Rayed Mahmud  
 **User Role:** Eligible Student, Club Officer and Campus Administrator  
 
-The QR attendance workspace supports ticket generation and event check-in.
+The QR attendance workspace supports ticket generation and authorized event check-in.
 
 **Main Functions:**
 
@@ -288,7 +323,11 @@ The QR attendance workspace supports ticket generation and event check-in.
 
 The backend prevents duplicate check-ins and rejects invalid, expired, or tampered tickets.
 
-**Figure 9:** QR attendance and check-in workspace.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9b08ba82-a1b6-423b-8f01-96510b43a15c" width="800" alt="QR Attendance and Check-in Workspace">
+</p>
+
+**Figure 7:** QR attendance and check-in workspace.
 
 **Implementation Note:** Existing eligible registration records are required because F06 is outside the current integrated scope. Physical-camera testing remains pending.
 
@@ -299,6 +338,7 @@ The backend prevents duplicate check-ins and rejects invalid, expired, or tamper
 ### 5.8 F08 — Venue Booking and Conflict Detection
 
 **Feature ID:** F08  
+**Feature Owner:** Rayed Mahmud  
 **User Role:** Club Officer and Campus Administrator  
 
 The venue booking workspace supports venue selection, booking requests, and administrative review.
@@ -312,7 +352,11 @@ The venue booking workspace supports venue selection, booking requests, and admi
 - Approve or reject booking requests.
 - Prevent overlapping venue approvals through application-level database transactions.
 
-**Figure 10:** Venue booking and calendar interface.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c250e5cd-7ac9-4c6c-bc30-61c9fa144d14" width="800" alt="Venue Booking and Conflict Detection">
+</p>
+
+**Figure 8:** Venue booking and calendar interface.
 
 **Evidence:** [F08 Integration PR #21](https://github.com/anantabhowmik038/campusconnect/pull/21)
 
@@ -321,9 +365,10 @@ The venue booking workspace supports venue selection, booking requests, and admi
 ### 5.9 F10 — Announcements and Notifications
 
 **Feature ID:** F10  
+**Feature Owner:** Omar Khaium  
 **User Role:** Authorized Users  
 
-The communication workspace presents announcements and notifications.
+The communication workspace presents announcements and user-specific notifications.
 
 **Main Functions:**
 
@@ -333,7 +378,11 @@ The communication workspace presents announcements and notifications.
 - Mark individual notifications as read.
 - Mark all notifications as read.
 
-**Figure 11:** Announcement feed and notification management interface.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/965e2736-e0f3-4b94-9e96-f98d6c48e694" width="800" alt="Announcements and Notifications Workspace">
+</p>
+
+**Figure 9:** Announcement feed and notification management interface.
 
 **Implementation Limitation:** Announcement publication is supported by the backend API, but the corresponding browser-based creation form remains outside the current implemented interface.
 
@@ -344,6 +393,7 @@ The communication workspace presents announcements and notifications.
 ### 5.10 F11 — Post-Event Feedback and Ratings
 
 **Feature ID:** F11  
+**Feature Owner:** Omar Khaium  
 **User Role:** Eligible Student  
 
 The feedback workspace allows eligible attendees to provide feedback for completed events.
@@ -359,7 +409,11 @@ The feedback workspace allows eligible attendees to provide feedback for complet
 
 The submission button remains disabled before an eligible event is selected.
 
-**Figure 12:** Post-event feedback and rating interface.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/bbb23d7a-fa24-489d-885c-6fbf3502e6a1" width="800" alt="Post-Event Feedback and Ratings Workspace">
+</p>
+
+**Figure 10:** Post-event feedback form and rating summary interface.
 
 **Implementation Note:** Feedback eligibility requires a completed event and a recorded attendance record.
 
@@ -381,26 +435,32 @@ The development and review activities included:
 8. Correcting inaccurate feature implementation statuses.
 9. Collecting representative application screenshots.
 
+The implementation process combined individual feature development with shared application integration.
+
 ---
 
 ## 7. UI Improvement Evidence
 
-### Dashboard Implementation Status Correction
+### 7.1 Dashboard Implementation Status Correction
 
-The original dashboard displayed all twelve features as Planned.
+The original dashboard displayed all twelve features as Planned, including features that had already been implemented and integrated.
 
-After integration, the dashboard was corrected to distinguish eight implemented features from four future-scope features.
+The dashboard was subsequently corrected to represent the actual implementation status.
 
-The correction included:
+| Interface Element | Previous Design | Corrected Design |
+|---|---|---|
+| Feature status | All features displayed Planned | Eight Implemented and four Future Scope |
+| Implementation count | Twelve planned features | Eight of twelve implemented |
+| Status badges | Generic planned badges | Green and neutral status badges |
+| Feature descriptions | Implementation pending | Updated functionality descriptions |
 
-- Updated feature descriptions.
-- Green Implemented badges.
-- Neutral Future Scope badges.
-- An accurate implementation count.
+### 7.2 Verification
 
-**Verification:** The corrected dashboard was observed in Chrome, and the frontend production build passed.
+The corrected dashboard was observed in Chrome, and the frontend production build passed.
 
-**Evidence:**
+The updated interface is presented in Figures 1 and 2.
+
+**Supporting Evidence:**
 
 - [Dashboard Correction Commit](https://github.com/anantabhowmik038/campusconnect/commit/73ee90b)
 - [Dashboard Correction PR #23](https://github.com/anantabhowmik038/campusconnect/pull/23)
@@ -416,20 +476,32 @@ The application interface was evaluated using:
 - Google Chrome Developer Tools.
 - Google Lighthouse.
 
-### Lighthouse Results
+### 8.1 Lighthouse Audit Results
 
-| Category | Latest Score |
+| Evaluation Category | Latest Score | Assessment |
+|---|---:|---|
+| Performance | 56/100 | Needs Improvement |
+| Accessibility | 95/100 | Good |
+| Best Practices | 100/100 | Good |
+| SEO | 91/100 | Good |
+
+The audit was conducted on the local CampusConnect dashboard.
+
+### 8.2 Usability Findings Summary
+
+| Metric | Result |
 |---|---:|
-| Performance | 56/100 |
-| Accessibility | 95/100 |
-| Best Practices | 100/100 |
-| SEO | 91/100 |
+| Nielsen heuristics evaluated | 10 |
+| Satisfied | 3 |
+| Partially satisfied | 6 |
+| Issue identified | 1 |
+| Total usability findings | 9 |
+| Corrected findings | 1 |
+| Open findings | 8 |
 
-The audit was conducted on the local dashboard.
+Lighthouse identified insufficient color contrast in Future Scope badges, notification timestamps, and dashboard footer text.
 
-Nine usability findings were documented, including one corrected issue and eight open findings.
-
-The scores do not represent complete application-wide accessibility certification.
+The recorded scores do not establish complete application-wide accessibility compliance.
 
 Detailed findings, screenshots, and recommendations are documented in Section 08 — Nielsen's 10 Usability Heuristics.
 
@@ -449,26 +521,34 @@ Detailed findings, screenshots, and recommendations are documented in Section 08
 | Announcement and notification rendering | Verified |
 | Feedback form rendering | Verified |
 | Automated backend regression testing | 73 Passed |
+| Lighthouse dashboard audit | Completed |
 | Complete interactive testing of all feature workflows | Pending |
 | Physical-camera QR testing | Pending |
 | Comprehensive mobile UI testing | Pending |
 
-Automated backend verification and frontend build success are reported separately from manual browser verification.
+Automated backend verification, frontend build verification, and manual browser verification are reported separately.
+
+Successful automated testing does not establish that every user interface interaction has been manually tested.
 
 ---
 
-## 10. Current UI Limitations
+## 10. Current UI Limitations and Recommendations
 
-- Complete interactive browser verification remains pending for some workflows.
-- Event proposal creation requires manual club identifier entry.
-- The announcement creation interface is not implemented.
-- Mobile navigation requires improvement.
-- Some interface elements have insufficient color contrast.
-- Feedback loading and deletion interactions require improvement.
-- Physical-camera QR scanning has not been manually verified.
-- F03, F06, F09 and F12 remain outside the current integrated release.
+| Identified Limitation | Recommended Improvement |
+|---|---|
+| Manual club identifier entry | Provide a named club selector |
+| Missing announcement creation interface | Implement a role-aware creation form |
+| Incomplete mobile navigation | Provide accessible mobile navigation |
+| Insufficient color contrast | Improve affected foreground and background colors |
+| Missing distinct feedback loading state | Introduce loading, empty, and error states |
+| Feedback deletion without confirmation | Provide confirmation or undo functionality |
+| Limited task-oriented user guidance | Add contextual instructions |
+| Incomplete physical-camera verification | Conduct interactive QR camera testing |
+| Incomplete browser workflow verification | Complete representative end-to-end tests |
 
-These limitations are documented to accurately represent the implemented application.
+F03, F06, F09, and F12 remain outside the current integrated release.
+
+These limitations are documented to accurately represent the implemented application and its remaining improvement opportunities.
 
 ---
 
@@ -478,6 +558,18 @@ CampusConnect provides an integrated React-based user interface for eight target
 
 The application uses shared navigation, reusable components, consistent visual styling, and structured user workflows.
 
-The frontend production build passed, representative interfaces were observed in the browser, and usability evaluation was completed using manual inspection and Google Lighthouse.
+The frontend production build passed, representative interfaces were observed in the browser, and usability evaluation was conducted using manual inspection and Google Lighthouse.
 
-The documented screenshots and remaining limitations provide evidence of the current UI implementation and opportunities for future improvement.
+The dashboard was corrected to accurately represent eight implemented features and four future-scope features.
+
+The documented screenshots, verification results, and remaining limitations provide practical evidence of the current user interface implementation.
+
+---
+
+## 12. References and Supporting Documentation
+
+- [CampusConnect GitHub Repository](https://github.com/anantabhowmik038/campusconnect)
+- [CampusConnect GitHub Wiki](https://github.com/anantabhowmik038/campusconnect/wiki)
+- [Dashboard Correction PR #23](https://github.com/anantabhowmik038/campusconnect/pull/23)
+- [Nielsen's 10 Usability Heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/)
+- [Google Lighthouse Documentation](https://developer.chrome.com/docs/lighthouse/overview/)
