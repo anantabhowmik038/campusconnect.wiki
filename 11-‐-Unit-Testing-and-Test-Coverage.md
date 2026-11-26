@@ -264,6 +264,7 @@ Git whitespace validation:
 git diff --check
 ```
 <img width="764" height="313" alt="Final_Frontend_Production_Build" src="https://github.com/user-attachments/assets/a28ad6d8-b7e1-4447-901c-5bb1e31d25db" />
+
 **Figure 2:** Successful frontend production build of the integrated CampusConnect application.
 
 ### 7.5 Pull Request Evidence
