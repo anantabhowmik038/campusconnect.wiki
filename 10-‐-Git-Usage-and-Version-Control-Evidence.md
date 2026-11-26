@@ -451,17 +451,27 @@ The repository overview demonstrates the shared source code structure and projec
 
 [View Repository](https://github.com/anantabhowmik038/campusconnect)
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/f1bdfeb0-2ca4-4cb0-8d80-5a71baa2b9ad" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f1bdfeb0-2ca4-4cb0-8d80-5a71baa2b9ad" width="800" alt="CampusConnect Repository Overview">
+</p>
 
 **Figure 1:** CampusConnect shared GitHub repository and source code structure.
+
+---
+
 ### 12.2 Branch Management
 
 Feature branches, integration branches, and correction branches demonstrate parallel development and controlled integration.
 
 [View Branches](https://github.com/anantabhowmik038/campusconnect/branches)
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/821dcc8c-ee8e-43d2-8fe0-d1719a3e607b" />
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/821dcc8c-ee8e-43d2-8fe0-d1719a3e607b" width="800" alt="GitHub Branch Management">
+</p>
 
 **Figure 2:** Feature-specific and integration branches used during development.
+
+---
 
 ### 12.3 Commit and Version History
 
@@ -469,21 +479,45 @@ Commit history demonstrates incremental implementation, integration, and changes
 
 [View Commit History](https://github.com/anantabhowmik038/campusconnect/commits/main/)
 
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/c46f9313-f7f4-4fef-a5b4-d91f7446d1b8" />
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/c55603a7-23f3-4a5b-904f-6b311e5c544d" />
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/904168a5-098a-4023-9455-6a1e47c2f856" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c46f9313-f7f4-4fef-a5b4-d91f7446d1b8" width="800" alt="Git Commit History Part 1">
+</p>
 
-**Figure 3:** Git commit history demonstrating incremental development and integration.
+**Figure 3(a):** Git commit and version history.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c55603a7-23f3-4a5b-904f-6b311e5c544d" width="800" alt="Git Commit History Part 2">
+</p>
+
+**Figure 3(b):** Additional Git commit history.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/904168a5-098a-4023-9455-6a1e47c2f856" width="800" alt="Git Commit History Part 3">
+</p>
+
+**Figure 3(c):** Continued version control history demonstrating incremental development.
+
+---
 
 ### 12.4 Merged Pull Requests
 
 Merged Pull Requests demonstrate how independently developed features were integrated into the main application.
 
 [View Merged Pull Requests](https://github.com/anantabhowmik038/campusconnect/pulls?q=is%3Apr+is%3Amerged)
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/ed58042b-afaa-4241-9a59-5565a4f36e5d" />
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/43a441eb-f93d-4970-a372-bce1b1a23a77" />
 
-**Figure 4:** Merged Pull Requests documenting feature integration into the main branch.
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ed58042b-afaa-4241-9a59-5565a4f36e5d" width="800" alt="Merged Pull Requests Part 1">
+</p>
+
+**Figure 4(a):** Merged Pull Requests documenting feature integration.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/43a441eb-f93d-4970-a372-bce1b1a23a77" width="800" alt="Merged Pull Requests Part 2">
+</p>
+
+**Figure 4(b):** Additional merged Pull Requests in the shared repository.
+
+---
 
 ### 12.5 Code Review Evidence
 
@@ -491,10 +525,14 @@ Review requests, review comments, and individual feature approval records demons
 
 - [F05 Pull Request #8](https://github.com/anantabhowmik038/campusconnect/pull/8)
 - [Integration Pull Request #18](https://github.com/anantabhowmik038/campusconnect/pull/18)
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/7b97b67c-2a6b-4fac-b4d9-50737443e003" />
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7b97b67c-2a6b-4fac-b4d9-50737443e003" width="800" alt="GitHub Code Review Evidence">
+</p>
 
 **Figure 5:** GitHub peer review evidence for the F05 feature.
 
+---
 
 ### 12.6 Contributor Evidence
 
@@ -502,13 +540,13 @@ Repository contributor history provides supporting evidence of development parti
 
 [View Contributors](https://github.com/anantabhowmik038/campusconnect/graphs/contributors)
 
-
-<img width="100%" alt="image" src="https://github.com/user-attachments/assets/fbadc37f-c996-4312-bf44-3d9ac868b08e" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/fbadc37f-c996-4312-bf44-3d9ac868b08e" width="800" alt="GitHub Team Contributors">
+</p>
 
 **Figure 6:** GitHub contributor history demonstrating team participation.
 
 ---
-
 ## 13. Final Version Control Status
 
 | Item | Final Status |
