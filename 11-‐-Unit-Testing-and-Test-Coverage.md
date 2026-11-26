@@ -227,7 +227,7 @@ No unsupported code coverage percentage is claimed.
 
 <img width="278" height="189" alt="Final_System_Testing_73_Passed" src="https://github.com/user-attachments/assets/60b5d0fd-a4ef-4252-8357-57671254c654" />
 
-
+**Figure 1:** Final automated testing results — 73 tests passed with zero failures and zero skipped tests.
 A subsequent dashboard-only update corrected the displayed feature implementation statuses. Its frontend production build also passed.
 
 ### 7.3 PostgreSQL Integration Testing
