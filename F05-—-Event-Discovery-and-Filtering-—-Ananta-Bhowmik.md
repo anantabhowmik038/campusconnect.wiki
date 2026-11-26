@@ -137,6 +137,7 @@ The F05 development test record reports:
 - `backend/test/publicEventPostgres.test.js`
 
 **Reference:** [F05 Test Evidence](https://github.com/anantabhowmik038/campusconnect/blob/feat/f05-event-discovery/docs/F05-TEST-EVIDENCE.md)
+<img width="284" height="215" alt="image" src="https://github.com/user-attachments/assets/53fd7960-1d2e-435f-b2b4-a4aeeb15a5f6" />
 
 ## 6. GitHub Evidence
 
