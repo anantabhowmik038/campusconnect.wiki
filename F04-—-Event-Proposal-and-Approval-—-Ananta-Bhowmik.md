@@ -179,7 +179,9 @@ duration_ms 1264.8233
 
 **Final Status:** F04 implemented and locally tested successfully. All 43 combined automated tests passed.
 
-**Integration Status:** Branch pushed and PR #18 created. Independent peer approval and final merge remain unconfirmed.
+**Final Integration Status:** PR #18 successfully merged into `main` (commit `3c66cba`). Post-merge testing passed all 43 automated tests with zero failures and zero skipped tests. The frontend production build also passed.
+
+Independent peer approval of PR #18 was not obtained.
 
 ---
 
