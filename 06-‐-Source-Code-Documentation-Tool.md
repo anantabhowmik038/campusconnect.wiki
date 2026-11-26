@@ -35,12 +35,11 @@ JSDoc is a JavaScript documentation generator that converts structured source co
 
 ### 2.2 Reasons for Selecting JSDoc
 
-- Compatible with the project's JavaScript-based technology stack.
+- Compatible with the project's JavaScript technology stack.
 - Supports structured documentation directly within source files.
-- Documents parameters, types, return values, and exceptions.
+- Documents parameters, data types, return values, and exceptions.
 - Generates browsable HTML documentation.
-- Improves collaboration among team members.
-- Supports maintainability and future development.
+- Improves team collaboration and maintainability.
 - Does not require changes to application business logic.
 
 ### 2.3 Documentation Environment
@@ -69,6 +68,12 @@ JSDoc was installed as a development dependency in the root CampusConnect projec
 npm install --save-dev jsdoc
 ```
 
+For a fresh repository checkout, install the committed dependencies using:
+
+```bash
+npm ci
+```
+
 ### 3.2 Version Verification
 
 The installed version was verified using:
@@ -79,17 +84,9 @@ npx jsdoc --version
 
 **Verified Version:** JSDoc 4.0.5.
 
-For a fresh repository checkout, the committed dependencies can be installed using:
-
-```bash
-npm ci
-```
-
 ### 3.3 Configuration
 
 A dedicated `jsdoc.json` configuration file was created in the repository root.
-
-The documentation setup processes backend JavaScript source files and generates HTML documentation in the configured output directory.
 
 | Configuration Item | Value |
 |---|---|
@@ -112,14 +109,21 @@ Run the following command from the repository root:
 npm run docs:generate
 ```
 
-The command generates the HTML documentation using the committed JSDoc configuration.
+The script executes:
+
+```bash
+jsdoc --configure jsdoc.json --pedantic
+```
+
+The command generates HTML documentation using the committed configuration.
 
 **Script Reference:** [package.json](https://github.com/anantabhowmik038/campusconnect/blob/825c3d4/package.json)
 
 ### 3.5 Terminal Verification Evidence
 
-
-<img width="687" height="544" alt="Screenshot 2026-11-26 171125" src="https://github.com/user-attachments/assets/7ba3083e-1352-4a25-a421-30a381928d34" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7ba3083e-1352-4a25-a421-30a381928d34" width="687" alt="JSDoc version verification and successful HTML generation">
+</p>
 
 **Figure 1:** JSDoc 4.0.5 version verification, successful documentation generation, and generated HTML output files.
 
@@ -129,15 +133,15 @@ The documentation generation completed without reported errors or warnings.
 
 ## 4. Documentation Format and Conventions
 
-JSDoc comment blocks are placed directly above the corresponding function definitions.
+JSDoc comment blocks are placed directly above their corresponding function definitions.
 
-The comments describe actual function behavior rather than repeating implementation statements.
+The comments describe actual function behavior, business rules, and implementation responsibilities.
 
 ### 4.1 Common Documentation Tags
 
 | Tag | Purpose |
 |---|---|
-| `@param` | Documents a function parameter, type, and description |
+| `@param` | Documents a parameter, its type, and description |
 | `@returns` | Describes the returned value or resolved promise |
 | `@throws` | Documents applicable error and exception conditions |
 | `@async` | Identifies asynchronous functions where applicable |
@@ -147,14 +151,14 @@ The comments describe actual function behavior rather than repeating implementat
 
 The following conventions are applied to documented functions:
 
-- Use a concise function description.
+- Provide a concise function description.
 - Document actual parameter names and expected types.
-- Explain important authorization requirements.
-- Describe relevant business rules and validation conditions.
+- Explain relevant authorization requirements.
+- Describe business rules and validation conditions.
 - Specify return values and asynchronous results.
 - Document applicable exceptions.
 - Keep documentation synchronized with implementation changes.
-- Avoid including credentials, tokens, passwords, or other sensitive information.
+- Avoid including credentials, passwords, tokens, or sensitive information.
 
 ### 4.3 General Documentation Structure
 
@@ -225,12 +229,11 @@ All paths below are relative to `backend/src/`.
 The documentation describes:
 
 - Administrator authorization.
-- Event proposal review requirements.
-- Pending-state validation.
+- Pending proposal requirements.
+- Approval and rejection decisions.
 - Submission-version validation.
 - Protection against stale review decisions.
-- Function parameters and return values.
-- Applicable error conditions.
+- Function parameters, exceptions, and return values.
 
 **Actual Source Code:** [F04 review() function and JSDoc comments](https://github.com/anantabhowmik038/campusconnect/blob/825c3d4/backend/src/services/eventService.js#L103)
 
@@ -243,10 +246,10 @@ The documentation describes:
 
 The documentation describes:
 
-- Registration ownership.
-- Student eligibility.
+- Registration ownership and eligibility.
 - Signed attendance ticket generation.
 - Ticket validity of 24 hours.
+- Restrictions on inactive or already checked-in registrations.
 - Applicable validation and authorization errors.
 - Function parameters and return values.
 
@@ -263,8 +266,8 @@ The documentation describes:
 
 - Attendance-based feedback eligibility.
 - Completed-event requirements.
-- Integer rating validation.
-- Feedback submission data.
+- Integer rating validation from 1 to 5.
+- Optional feedback comments of up to 2,000 characters after trimming.
 - Saved feedback return values.
 - Applicable error conditions.
 
@@ -281,7 +284,7 @@ The documentation describes:
 | Documented JavaScript files | 13 |
 | Integrated features represented | 8 |
 
-F03, F06, F09, and F12 are outside the current integrated release and are not presented as implemented features in this documentation.
+F03, F06, F09, and F12 are outside the current integrated release and are not presented as implemented features.
 
 ---
 ## 6. Generated HTML Documentation
@@ -295,7 +298,9 @@ JSDoc successfully generated browsable HTML documentation from the documented ba
 | `docs/generated/jsdoc/` | Generated documentation directory |
 | `index.html` | Documentation homepage |
 | `global.html` | Function and type reference |
-| Additional generated resources | Source references, styles and navigation |
+| `fonts/` | Documentation fonts |
+| `scripts/` | Documentation scripts |
+| `styles/` | Documentation stylesheets |
 
 ### Opening the Documentation
 
@@ -313,21 +318,25 @@ start "" "docs\generated\jsdoc\index.html"
 
 The generated documentation can be opened locally without starting the CampusConnect frontend or backend servers.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5047603d-c626-457e-a108-1479c3047480" width="1000" alt="Generated CampusConnect JSDoc homepage">
+</p>
 
-<img width="1820" height="910" alt="Screenshot 2026-11-26 171245" src="https://github.com/user-attachments/assets/5047603d-c626-457e-a108-1479c3047480" />
+**Figure 2:** Generated CampusConnect JSDoc homepage displaying 23 documented backend functions.
 
-**Figure 2:** Generated CampusConnect JSDoc homepage displaying the documented backend function reference.
+---
 
 ### 6.1 F04 — Event Proposal and Approval Documentation
 
-The generated reference for `review()` provides structured information about administrator authorization, event proposal status, submission-version validation, parameters, exceptions, and return values.
+The generated reference for `review()` provides structured information about administrator authorization, proposal status, submission-version validation, function parameters, exception conditions, and return values.
 
 This documentation helps developers understand the event approval workflow and the restrictions applied to administrative decisions.
 
-<img width="1431" height="904" alt="Screenshot 2026-11-26 171400" src="https://github.com/user-attachments/assets/d697f139-16d8-4cd7-94c6-5d1571fa1824" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d697f139-16d8-4cd7-94c6-5d1571fa1824" width="1000" alt="Generated JSDoc reference for the F04 review function">
+</p>
 
-
-**Figure 3:** Generated JSDoc reference for the F04 review() function, showing function parameters, validation requirements, exception conditions, and return type.
+**Figure 3:** Generated JSDoc reference for the F04 `review()` function, showing parameters, validation requirements, exception conditions, and return type.
 
 ---
 
@@ -337,9 +346,11 @@ The generated reference for `issueTicket()` describes registration eligibility, 
 
 This documentation supports understanding of the attendance ticket generation process and its security-related requirements.
 
-<img width="1573" height="875" alt="Screenshot 2026-11-26 171422" src="https://github.com/user-attachments/assets/32700cb5-da40-43c7-9542-61e3dea6c46f" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/32700cb5-da40-43c7-9542-61e3dea6c46f" width="1000" alt="Generated JSDoc reference for the F07 issueTicket function">
+</p>
 
-**Figure 4:** Generated JSDoc reference for the F07 issueTicket() function, showing registration eligibility, ticket validity, parameters, exception conditions, and return values.
+**Figure 4:** Generated JSDoc reference for the F07 `issueTicket()` function, showing registration eligibility, ticket validity, parameters, exception conditions, and return values.
 
 ---
 
@@ -349,11 +360,11 @@ The generated reference for `saveFeedback()` describes completed-event requireme
 
 This documentation supports understanding of the feedback submission workflow and its business rules.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b930b2b8-197e-4d37-989c-04a0df742b0b" width="1000" alt="Generated JSDoc reference for the F11 saveFeedback function">
+</p>
 
-<img width="1346" height="914" alt="Screenshot 2026-11-26 171440" src="https://github.com/user-attachments/assets/b930b2b8-197e-4d37-989c-04a0df742b0b" />
-
-
-**Figure 5:** Generated JSDoc reference for the F11 saveFeedback() function, showing eligibility requirements, rating validation, exceptions, and return values.
+**Figure 5:** Generated JSDoc reference for the F11 `saveFeedback()` function, showing eligibility requirements, rating validation, exceptions, and return values.
 
 ---
 
@@ -377,7 +388,7 @@ This documentation supports understanding of the feedback submission workflow an
 
 ### 7.2 Regression Testing and Build Verification
 
-Regression testing was performed after the documentation changes to verify that application behavior remained unchanged.
+Regression testing was performed after the documentation changes to check that existing application behavior remained unchanged.
 
 | Verification Activity | Result |
 |---|---|
@@ -394,7 +405,7 @@ The regression tests used the isolated `campusconnect_test` PostgreSQL database.
 
 The JavaScript token comparison covered all 13 changed backend source files and found no differences after excluding comments.
 
-These checks were performed on the documentation branch before integration.
+These verification activities were performed on the documentation branch before integration.
 
 ### 7.3 Scope of Changes
 
@@ -452,20 +463,22 @@ npm ci
 npm run docs:generate
 ```
 
-The generated output is available at:
+The generated documentation entry point is:
 
 ```text
 docs/generated/jsdoc/index.html
 ```
 
+After merging Pull Request #24, the local main branch was synchronized with the remote repository and the working tree was verified as clean.
+
 ---
 
 ## 9. Documentation Maintenance Procedure
 
-The team follows the following documentation maintenance procedure:
+The recommended documentation maintenance procedure is:
 
 1. Update JSDoc comments whenever documented function behavior changes.
-2. Keep parameter names and data types synchronized with actual signatures.
+2. Keep parameter names and data types synchronized with actual function signatures.
 3. Update authorization and validation requirements when applicable.
 4. Document relevant return values and exceptions.
 5. Regenerate HTML documentation.
@@ -503,9 +516,9 @@ HTML documentation was generated successfully without reported errors or warning
 
 The documentation changes were verified through 73 passing backend regression tests, a successful frontend production build, Git diff validation, and JavaScript token comparison.
 
-The changes were committed and integrated into the main branch through Pull Request #24.
+The changes were integrated into the main branch through Pull Request #24.
 
-This documentation improves source code readability, team collaboration, maintainability, and understanding of important application business rules.
+The resulting documentation provides structured function references that support source code readability, team collaboration, maintainability, and understanding of important application business rules.
 
 ---
 
