@@ -149,7 +149,9 @@ flowchart TD
 ### 3.3 Updated Board Evidence
 
 
-<img width="1898" height="977" alt="TF3" src="https://github.com/user-attachments/assets/4222b1ba-0bf9-4ea6-933e-ce2401b91a97" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4222b1ba-0bf9-4ea6-933e-ce2401b91a97" width="1000" alt="TF3">
+</p>
 
 **Figure 1:** Updated CampusConnect Implementation & Testing board showing completed tasks, pending review tasks, and the FUTURE SCOPE list.
 
@@ -244,7 +246,9 @@ Individual F04 testing previously recorded 17 passing automated tests.
 The feature was integrated with shared authentication and club dependencies through the final integration activities.
 
 
-<img width="1344" height="783" alt="TF1" src="https://github.com/user-attachments/assets/82f31951-f77e-4d10-9eef-b6c30ad7ce73" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/82f31951-f77e-4d10-9eef-b6c30ad7ce73" width="1000" alt="TF1">
+</p>
 
 **Figure 2:** Updated F04 Trello card showing completed task status, implementation description, and development records.
 
@@ -288,7 +292,9 @@ Individual F05 testing previously recorded 12 passing automated tests.
 
 The task description was updated to reflect the final integrated release.
 
-<img width="1338" height="857" alt="TF2" src="https://github.com/user-attachments/assets/b9d0fc56-e88d-4b14-9666-a2fcfad2ec69" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b9d0fc56-e88d-4b14-9666-a2fcfad2ec69" width="1000" alt="TF2">
+</p>
 
 **Figure 3:** Updated F05 Trello card showing completed task status, implementation details, and integration references.
 
@@ -416,7 +422,9 @@ The F04 and F05 pull request references were shared in `#general-discussion`, to
 
 The communication connected Discord discussions with GitHub pull requests and Trello task tracking.
 
-<img width="1791" height="896" alt="D1" src="https://github.com/user-attachments/assets/05cf0e12-6f4b-4842-81de-db71eedcb959" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/05cf0e12-6f4b-4842-81de-db71eedcb959" width="1000" alt="D1">
+</p>
 
 **Figure 4:** F04 and F05 peer review coordination through Discord, including GitHub pull request references.
 
@@ -433,7 +441,9 @@ During the F01 authentication review, four categories of issues were communicate
 
 The responsible developer was requested to inspect the GitHub review comments and make the necessary corrections.
 
-<img width="1797" height="879" alt="D2" src="https://github.com/user-attachments/assets/c905ef1d-8be5-413d-98c3-63407e9602d2" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c905ef1d-8be5-413d-98c3-63407e9602d2" width="1000" alt="D2">
+</p>
 
 **Figure 5:** F01 authentication and RBAC security review communication in the general-discussion channel.
 
@@ -473,7 +483,9 @@ The announcement covered:
 - GitHub Wiki and final report contributions.
 - Trello task updates.
 
-<img width="1795" height="875" alt="D3" src="https://github.com/user-attachments/assets/30bc3d5f-124b-45ee-83c3-7109cfdc741f" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/30bc3d5f-124b-45ee-83c3-7109cfdc741f" width="1000" alt="D3">
+</p>
 
 **Figure 6:** Historical project deadline announcement and team completion instructions.
 
@@ -495,7 +507,9 @@ An early development report documented:
 - Frontend production build.
 - PostgreSQL database setup.
 
-<img width="1816" height="901" alt="D4" src="https://github.com/user-attachments/assets/f772c578-d1ee-4e6f-8457-0ab4d811d2b9" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f772c578-d1ee-4e6f-8457-0ab4d811d2b9" width="1000" alt="D4">
+</p>
 
 **Figure 7:** Daily development progress report and backend connectivity verification shared through Discord.
 
@@ -528,7 +542,11 @@ Representative implemented API endpoints include:
 
 The technical implementation is documented in the repository and Section 04 — Architectural Pattern.
 
-<img width="1785" height="885" alt="D5" src="https://github.com/user-attachments/assets/841a40fb-879e-451a-8e1d-81f895fe22c5" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/841a40fb-879e-451a-8e1d-81f895fe22c5" width="1000" alt="D5">
+</p>
+
+**Figure 8:** API and database integration technical update.
 
 The technical summary should be treated as a current integration update, not as evidence of an earlier discussion that did not occur.
 
